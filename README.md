@@ -7,6 +7,7 @@
 
 > **"Let AI Speak to Your Money"**
 
+
 FinPilot AI is an innovative financial technology solution that combines emotional intelligence with predictive analytics to revolutionize personal finance management. Unlike traditional expense trackers, FinPilot predicts financial challenges, provides proactive recommendations, and takes autonomous action to optimize your financial health.
 
 ## 🚀 Live Application
